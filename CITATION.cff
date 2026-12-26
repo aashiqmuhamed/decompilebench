@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use DecompileBench, please cite the accompanying blog post."
+title: DecompileBench
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/aashiqmuhamed/decompilebench"
+authors:
+  - given-names: Aashiq
+    family-names: Muhamed
+    affiliation: Carnegie Mellon University
+  - given-names: Virginia
+    family-names: Smith
+    affiliation: Carnegie Mellon University
+  - given-names: Zico
+    family-names: Kolter
+    affiliation: Carnegie Mellon University
+preferred-citation:
+  type: blog
+  title: Towards Scalable Neural Network Decompilation
+  authors:
+    - given-names: Aashiq
+      family-names: Muhamed
+      affiliation: Carnegie Mellon University
+    - given-names: Virginia
+      family-names: Smith
+      affiliation: Carnegie Mellon University
+    - given-names: Zico
+      family-names: Kolter
+      affiliation: Carnegie Mellon University
+  year: 2026
