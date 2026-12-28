@@ -3,7 +3,7 @@
 **Aashiq Muhamed, Virginia Smith, and Zico Kolter**<br>
 Carnegie Mellon University
 
-[Quick start](#quick-start) · [Run Claude Code](#run-claude-code) · [Bring your own agent](#bring-your-own-agent) · [Tasks](docs/tasks.md) · [Citation](#citation)
+[Blog post](https://forgelab-research.github.io/blog/neural-network-decompilation/) · [Quick start](#quick-start) · [Run Claude Code](#run-claude-code) · [Bring your own agent](#bring-your-own-agent) · [Tasks](docs/tasks.md) · [Citation](#citation)
 
 **DecompileBench is a benchmark for automated mechanistic interpretability.** Across six tasks, an AI agent studies a model’s behavior and writes a standalone Python program that predicts the model’s answers.
 
@@ -115,13 +115,14 @@ Already have predictions? Install with `python -m pip install .` and use [the sc
 
 ## Citation
 
-Aashiq Muhamed, Virginia Smith, and Zico Kolter. *Towards Scalable Neural Network Decompilation*. 2026.
+Aashiq Muhamed, Virginia Smith, and Zico Kolter. [*Towards Scalable Neural Network Decompilation*](https://forgelab-research.github.io/blog/neural-network-decompilation/). Forge Lab, Carnegie Mellon University, 2026.
 
 ```bibtex
 @misc{muhamed2026decompilation,
   title  = {{Towards Scalable Neural Network Decompilation}},
   author = {Muhamed, Aashiq and Smith, Virginia and Kolter, Zico},
   year   = {2026},
-  note   = {Blog post}
+  note   = {Forge Lab blog, Carnegie Mellon University},
+  url    = {https://forgelab-research.github.io/blog/neural-network-decompilation/}
 }
 ```
